@@ -23,7 +23,7 @@ namespace SmokeCLI
 
 
             Console.WriteLine("5.feladat");
-            for (int i = 0; i < 10; i++) Console.WriteLine($"{residents[i]}");
+            for (int i = 0; i < 10; i++) Console.WriteLine($"{residents[i]}\n");
 
             Console.WriteLine("6.feladat");
             var f6a = residents.Where(
